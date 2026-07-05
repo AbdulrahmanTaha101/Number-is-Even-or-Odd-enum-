@@ -18,7 +18,15 @@ int ReadNumber()
 
 enNumberType CheckNumberType(int number)
 {
-	return enNumberType (number % 2 == 0) ;
+	int Result = number % 2;
+	if (Result == 0)
+	{
+		return enNumberType::Even;
+	}
+	else
+	{
+		return enNumberType::Odd;
+	}
 }
 void PrintResult(enNumberType numberType)
 {
